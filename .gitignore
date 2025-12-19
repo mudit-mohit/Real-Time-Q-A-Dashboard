@@ -1,0 +1,87 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor/IDE directories
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database files (SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache and builds (in case someone runs at root)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+*.egg
+
+# Node modules and builds (in case someone runs npm at root)
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Vercel / Netlify / other deployment artifacts
+.vercel
+.netlify
+
+# Temporary files
+tmp/
+temp/
+
+# Coverage reports
+coverage/
+.htmlcov/
+.pytest_cache/
+.coverage
+.coverage.*
+
+# Jupyter/IPython
+.ipynb_checkpoints
+
+# Miscellaneous
+*.bak
+*.tmp
+*.temp
